@@ -128,3 +128,22 @@ p {
 }
 
 
+footer{
+    background-color:  rgb(5, 33, 128);
+    padding: 65px;
+
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    color: white;
+}
+
+footer div img{
+    width: 255px;
+
+}
+
+footer div h2{
+    font-weight: normal;
+}
+
