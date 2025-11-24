@@ -8,37 +8,90 @@ function buscarCarros() {
             let divContainer = document.getElementById("carros")
 
             data.forEach(carro => {
-                
-                let card = document.createElement(div)
+
+                let card = document.createElement("div")
 
                 card.innerHTML = `
-                div
-                
+                <div> 
+                <img src="${carro.imagem}"/>
+                <h1>${carro.nome}</h1>
+                <p class = "peixe" ><strong>Preço:</strong> ${carro.preco}</p>
+                <button class = "btncarro" > Comprar </button>
+                <div/>
                 `
-                
-            });
-    
-                
 
-            </div>
-                 
+                divContainer.append(card)
+
+
+
+
+            });
         })
+
 }
+
+buscarCarros()
+
 
 function buscarMotos() {
-   fetch("http://10.92.199.53:3000/motos")
+    fetch("http://10.92.199.53:3000/motos")
         .then((res) => res.json())
         .then((data) => {
-            document.getElementById("motos").innerHTML = `
-            <div>
-                <img src="${data.imagem}"/>
-                <h1>${data.nome}</h1>
-                <p><strong>Nome:</strong> ${data.nome}</p>
-                <p><strong>Preço:</strong> ${data.preço}</p>
-                
 
-            </div>
-                 `
+
+            //div onde os carros vão ficar
+            let divContainer1 = document.getElementById("motos")
+
+            data.forEach(moto => {
+
+                let card = document.createElement("div")
+
+                card.innerHTML = `
+                <div> 
+                <img src="${moto.imagem}"/>
+                <h1>${moto.nome}</h1>
+                <p class = "peixe" ><strong>Preço:</strong> ${moto.preco}</p>
+                <button class = "btncarro"> Comprar </button>
+            
+                <div/>
+                `
+
+                divContainer1.append(card)
+
+
+            });
+
         })
 }
+
+buscarMotos()
+
+
+function mostrarVendedores() {
+    fetch("http://10.92.199.53:3000/vendedores")
+        .then((resp) => resp.json())
+        .then((data) => {
+
+            let div = document.getElementById("vendedores")
+
+            data.forEach(vendedores => {
+
+                let cardsVendedores = document.createElement("div")
+
+                cardsVendedores.innerHTML = `
+            <div class ="cardVendedores">
+                <img src ="${vendedores.imagem}" />
+                <p class= "nomes">${vendedores.nome} </p>
+            </div>
+            `
+
+                div.append(cardsVendedores)
+
+            });
+
+        });
+
+}
+
+mostrarVendedores()
 
