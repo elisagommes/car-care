@@ -1,2 +1,2 @@
 # car-care
-atividade 24-11
+A Car Care é uma loja especializada na venda de carros e motos novos cuidadosamente selecionados, sempre priorizando segurança e preço justo, oferençendo variedade, qualidade e confianças em cada veículo. Nosso objetivo é tornar a experiência de compra trasparente e acessível, dando todo suporte e apoio, aqui você encontra um ótimo atendimento e melhores oportunidades do mercado automotivo.
