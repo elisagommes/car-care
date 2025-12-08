@@ -1,5 +1,5 @@
 function buscarCarros() {
-    fetch("http://10.92.199.53:3000/carros")
+    fetch("http://10.92.199.13:3000/carros")
         .then((res) => res.json())
         .then((data) => {
 
@@ -34,7 +34,7 @@ buscarCarros()
 
 
 function buscarMotos() {
-    fetch("http://10.92.199.53:3000/motos")
+    fetch("http://10.92.199.13:3000/motos")
         .then((res) => res.json())
         .then((data) => {
 
@@ -68,7 +68,7 @@ buscarMotos()
 
 
 function mostrarVendedores() {
-    fetch("http://10.92.199.53:3000/vendedores")
+    fetch("http://10.92.199.13:3000/vendedores")
         .then((resp) => resp.json())
         .then((data) => {
 
